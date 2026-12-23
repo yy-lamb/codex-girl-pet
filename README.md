@@ -1,6 +1,16 @@
 # Codex Girl Pet · Codex 娘桌宠
 
+<p align="center">
+  <img src="previews/blink.gif" alt="Codex Girl blinking" width="192">
+</p>
+
 一个适用于 Codex 和 ChatGPT Dot 的动态桌宠。支持眨眼、思考、工作、等待、开心、睡眠等 9 类动画，以及 16 个环视方向。
+
+## 动画示例 / Animation examples
+
+| 跳跃 / Jump | 环视 / Look around |
+| :---: | :---: |
+| <img src="previews/jump.gif" width="192" alt="Jump"> | <img src="previews/look-around.gif" width="192" alt="Look around"> |
 
 ## 安装
 
@@ -19,7 +29,7 @@
 
 - [Robincheein / Blue-Fat-Fish-Table-Fridge](https://github.com/Robincheein/Blue-Fat-Fish-Table-Fridge)：原角色立绘及动作参考。
 
-本仓库提供生成代码，原素材由程序从参考项目获取，供个人桌面装饰使用。
+本仓库提供生成代码和三个效果演示，原素材由程序从参考项目获取，供个人桌面装饰使用。
 
 ---
 
@@ -44,4 +54,4 @@ An animated Codex Girl companion for Codex and ChatGPT Dot, with nine animation 
 
 - [Robincheein / Blue-Fat-Fish-Table-Fridge](https://github.com/Robincheein/Blue-Fat-Fish-Table-Fridge): original character artwork and animation reference.
 
-This repository contains the generation code. The script retrieves the original assets from the reference project for personal desktop use.
+This repository contains the generation code and three demonstration GIFs. The script retrieves the original assets from the reference project for personal desktop use.
