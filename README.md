@@ -8,9 +8,23 @@
 
 ## 动画示例 / Animation Examples
 
-| 跳跃 / Jump | 环视 / Look Around | 工作 / Working |
-| :---: | :---: | :---: |
-| <img src="previews/jump.gif" width="192" alt="Jump"> | <img src="previews/look-around.gif" width="192" alt="Look around"> | <img src="previews/working.gif" width="192" alt="Working"> |
+<table align="center">
+  <tr>
+    <td align="center"><b>向左移动 / Move Left</b><br><img src="previews/move-left.gif" width="192" alt="向左移动 / Move Left"></td>
+    <td align="center"><b>跳跃 / Jump</b><br><img src="previews/jump.gif" width="192" alt="跳跃 / Jump"></td>
+    <td align="center"><b>向右移动 / Move Right</b><br><img src="previews/move-right.gif" width="192" alt="向右移动 / Move Right"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>挥手 / Wave</b><br><img src="previews/wave.gif" width="192" alt="挥手 / Wave"></td>
+    <td align="center"><b>环视 / Look Around</b><br><img src="previews/look-around.gif" width="192" alt="环视 / Look Around"></td>
+    <td align="center"><b>失败 / Failed</b><br><img src="previews/failed.gif" width="192" alt="失败 / Failed"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>等待 / Waiting</b><br><img src="previews/waiting.gif" width="192" alt="等待 / Waiting"></td>
+    <td align="center"><b>工作 / Working</b><br><img src="previews/working.gif" width="192" alt="工作 / Working"></td>
+    <td align="center"><b>思考 / Reviewing</b><br><img src="previews/review.gif" width="192" alt="思考 / Reviewing"></td>
+  </tr>
+</table>
 
 ## 安装 / Installation
 
